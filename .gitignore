@@ -1,0 +1,74 @@
+# Python
+**/__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# Environment variables and secrets
+.env
+.env.local
+*.key
+credentials.json
+
+# Training outputs and logs
+logs/
+*.log
+training_output.log
+checkpoints/
+*.ckpt
+*.pth
+*.safetensors
+
+# Downloaded weights
+downloaded_weights/
+*.tar.gz
+*.zip
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data files (uncomment if you don't want to track datasets)
+# data/
+# *.jsonl
+# *.csv
+
+# WandB
+wandb/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# System files
+.sync_state

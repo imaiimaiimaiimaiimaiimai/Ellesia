@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(chmod:*)",
+      "Bash(python3:*)",
+      "Bash(export:*)",
+      "Bash(python -m tinker_cookbook.recipes.ellesia_sda.train:*)",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(find:*)",
+      "Bash(unset:*)",
+      "Bash(env)",
+      "Read(//home/imai/.cache/huggingface/**)",
+      "Bash(timeout 300 python:*)",
+      "Bash(./monitor_training.sh:*)",
+      "Bash(tar:*)",
+      "Bash(cat:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
